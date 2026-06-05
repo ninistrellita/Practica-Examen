@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F9F8F6; 
+    color: #1C2A22;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    padding: 2rem;
+}
+
+.editorial-header {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto 4rem auto;
+    border-bottom: 1px solid #1C2A22;
+    padding-bottom: 2rem;
+}
+
+.header-date {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #7A827E;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 0.5rem 0;
+}
+
+.header-tagline {
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    color: #4A6B56;
+}
+
+.magazine-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.featured-article {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+
+.featured-article .article-title {
+    font-size: 2.5rem;
+    line-height: 1.15;
+    margin: 0.5rem 0 1.5rem 0;
+}
+
+.articles-subgrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+@media (min-width: 768px) {
+    .articles-subgrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.article-image-wrapper {
+    overflow: hidden;
+    background-color: #e5e5e5;
+    margin-bottom: 1rem;
+}
+
+.article-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    filter: grayscale(15%) contrast(95%);
+    transition: transform 0.5s ease;
+}
+
+.standard-article .article-img {
+    height: 250px;
+}
+
+.article-image-wrapper:hover .article-img {
+    transform: scale(1.03);
+}
+
+.category {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #4A6B56;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.article-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1C2A22;
+}
+
+.standard-article .article-title {
+    font-size: 1.4rem;
+    line-height: 1.3;
+}
+
+.excerpt {
+    font-size: 0.95rem;
+    color: #4A524E;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.read-more {
+    font-size: 0.85rem;
+    text-decoration: none;
+    color: #1C2A22;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #1C2A22;
+    padding-bottom: 2px;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+.editorial-footer {
+    text-align: center;
+    max-width: 1200px;
+    margin: 6rem auto 0 auto;
+    border-top: 1px solid #E2E0DB;
+    padding-top: 2rem;
+    font-size: 0.85rem;
+    color: #7A827E;
+}
+
+.page-pie {
+    text-align: center;
+    margin-top: 4rem;
+    font-size: 0.75rem;
+    color: #7A827E;
+}
