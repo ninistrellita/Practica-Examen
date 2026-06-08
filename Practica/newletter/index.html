@@ -3,29 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulario </title>
+    <title>Newsletter - Target Hack</title>
     <link rel="stylesheet" href="Css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Formulario de suscripcion</h1>
-    </header>
 
-    <section class="contacto">
-        <div class="formulario">
-            <h2>Nombre</h2>
-            <input type="text" placeholder="Ingrese su nombre">
-            
-            <h2>Email</h2>
-            <input type="email" placeholder="Ingrese su email">
-
-            <button type="submit">Suscribirse</button>
-
-            <div class="terminos-contenedor">
-                <input type="checkbox" id="terminos" name="condiciones" value="aceptado">
-                <label for="terminos" class="consentimiento">Acepto los términos y condiciones</label>
-            </div>
+    <div class="newsletter-card">
+        <div class="newsletter-header">
+            <div class="brand-tag">⚡ Target Hack</div>
+            <h2>Mantente un paso adelante</h2>
+            <p>Recibe semanalmente en tu bandeja estrategias avanzadas de optimización, código limpio y auditorías de seguridad.</p>
         </div>
-    </section>
-</body> 
+
+        <form action="#" method="POST" class="newsletter-form">
+
+            <div class="input-container">
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Tu correo electrónico principal"
+                    required
+                    autocomplete="email"
+                >
+                <label for="email" class="input-label">Correo electrónico</label>
+            </div>
+
+            <button type="submit" class="btn-subscribe">
+                <span>Suscribirse a la Newsletter</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+
+            <div class="legal-container">
+                <input type="checkbox" id="privacy" name="privacy" required>
+                <label for="privacy">
+                    Acepto la <a href="#politica" class="legal-link">Política de Privacidad</a> y consiento el tratamiento de mis datos para el envío de información técnica y comercial. 🔒
+                </label>
+            </div>
+
+        </form>
+    </div>
+
+</body>
 </html>

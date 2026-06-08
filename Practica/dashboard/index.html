@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Impacto — Eco-Points</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+            <div class="user-profile">
+                <span class="avatar">🌱</span>
+                <div>
+                    <h1>¡Hola, Eco-Leader!</h1>
+                    <p class="welcome-text">Aquí está el recuento de tu impacto ambiental acumulado este mes.</p>
+                </div>
+            </div>
+            <div class="level-badge">Nivel 4: Guardián del Bosque</div>
+        </header>
+
+        <main class="metrics-grid">
+
+            <div class="card card-accent">
+                <div class="card-icon">✨</div>
+                <div class="card-info">
+                    <h3>Eco-Points</h3>
+                    <div class="card-value">2,450 <span class="unit">pts</span></div>
+                    <p class="card-context">Próxima recompensa a los 3,000 pts</p>
+                    <progress value="2450" max="3000"></progress>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">☁️</div>
+                <div class="card-info">
+                    <h3>$CO_2$ Reducido</h3>
+                    <div class="card-value">142.8 <span class="unit">kg</span></div>
+                    <p class="card-context">Equivalente a no usar el auto por 15 días</p>
+                    <div class="trend up">▲ 12% más que el mes pasado</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌳</div>
+                <div class="card-info">
+                    <h3>Árboles Plantados</h3>
+                    <div class="card-value">12 <span class="unit">árboles</span></div>
+                    <p class="card-context">8 plantados directamente por tus retos</p>
+                    <div class="mini-forest">🌳🌳🌳🌳🌳🌳🌳🌳<span class="opaque">🌳🌳🌳🌳</span></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💧</div>
+                <div class="card-info">
+                    <h3>Agua Ahorrada</h3>
+                    <div class="card-value">840 <span class="unit">Litros</span></div>
+                    <p class="card-context">Meta mensual: 1,000 Litros</p>
+                    <progress value="840" max="1000"></progress>
+                </div>
+            </div>
+
+        </main>
+
+        <footer class="dashboard-footer">
+            <h3>Última acción ecológica</h2>
+            <div class="recent-activity">
+                <span class="activity-dot"></span>
+                <p>Registraste 15 km en bicicleta en lugar de automóvil propio. <strong>+150 Eco-Points</strong></p>
+                <span class="activity-time">Hace 2 horas</span>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
